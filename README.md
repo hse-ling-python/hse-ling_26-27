@@ -222,6 +222,16 @@
     <td align="center">30.11.2026</td>
     <td align="center">30.11.2026</td>
   </tr>
+  <tr>
+    <td>18</td>
+    <td>Python и веб-разработка</td>
+    <td>
+      <a href=https://github.com/hse-ling-python/hse-ling_26-27/blob/main/seminars/2026_webdev.ipynb>Тетрадка</a>
+    </td>
+    <td align="center">07.12.2026</td>
+    <td align="center">07.12.2026</td>
+    <td align="center">07.12.2026</td>
+  </tr>
 </table>
 
 
