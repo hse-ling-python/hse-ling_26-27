@@ -232,6 +232,16 @@
     <td align="center">07.12.2026</td>
     <td align="center">07.12.2026</td>
   </tr>
+  <tr>
+    <td>19</td>
+    <td>HTTP API</td>
+    <td>
+      <a href=https://github.com/hse-ling-python/hse-ling_26-27/blob/main/seminars/2026_api.ipynb>Тетрадка</a>
+    </td>
+    <td align="center">14.12.2026</td>
+    <td align="center">14.12.2026</td>
+    <td align="center">14.12.2026</td>
+  </tr>
 </table>
 
 
@@ -244,6 +254,7 @@
 |2|[Pandas](https://github.com/hse-ling-python/hse-ling_26-27/blob/main/homeworks/hw2_2026_pandas.ipynb)|19.10.2026, 23:59|
 |3|[NLP-инструменты](https://github.com/hse-ling-python/hse-ling_26-27/blob/main/homeworks/hw3_2026.ipynb)|07.11.2026, 23:59|
 |4|[Краулинг](https://github.com/hse-ling-python/hse-ling_26-27/blob/main/homeworks/hw4_2026.md)|05.12.2026, 23:59|
+|5|[Базы данных и SQL](https://github.com/hse-ling-python/hse-ling_26-27/blob/main/homeworks/hw5_sql_2026.ipynb)|20.12.2026, 23:59|
 
 
 ## Дополнительные материалы
